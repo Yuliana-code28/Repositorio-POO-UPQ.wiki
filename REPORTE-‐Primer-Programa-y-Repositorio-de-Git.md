@@ -22,4 +22,6 @@ Y aquí está el llamado usando ese archivo de tipo clase:
 
 * Creación de repositorio.
 
-Para crear un repositorio primero 
+Para crear un repositorio primero fuí a al apartado "crear nuevo repositorio", añadí un titulo y una descripción y lo deje como publico.
+Ahora, en el cmder, introduje los siguientes comandos  en orden:
+1. 
