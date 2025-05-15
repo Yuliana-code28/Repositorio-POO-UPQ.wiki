@@ -15,6 +15,7 @@ El código es el siguiente:
 > }
 
 Después de crear el programa, ejecutamos el comando "javac (nombre del archivo).java", en mi caso "javac HelloWorld.java", esto crea un archivo de tipo clase, con él que posteriormente pude ejecutar el programa, tal cuál se muestra en la imagen, se uso el comando:
+
 ![image](https://github.com/user-attachments/assets/af76457c-ef16-4884-8bf8-dd7b8db18eff)
 
 Y aquí está el llamado usando ese archivo de tipo clase:
@@ -55,6 +56,9 @@ Donde:
 * "git push -u" es simplemente para guardar esos cambios pero sin hacerlo en el futuro
 * "git pull" descarga los cambios recientes del repositorio, ayuda a mantener el código actualizado.
 # RESULTADO
+Repositorio ya en Github.
+
+![image](https://github.com/user-attachments/assets/ed5b370f-7003-4fd9-a299-65da45929f65)
 
 # CONCLUSIONES
 Creo que la parte del codigo de Java fue bastante sencilla, pero la configuración de git puede ser un poco confunsa, sin embargo, creo que con practica será mucho más sencillo. 
