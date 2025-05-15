@@ -1,5 +1,6 @@
+# INTRODUCCIÓN 
 En nuestras últimas dos sesiones de clase, estuvimos trabajando en la creación de un programa en Java y un repositorio en github, en este reporte estaré hablando sobre lo realizado en dichas clases.
-
+# DESARROLLO
 * Código de java.
 
 Iniciando con el código en java, se realizó un clásico "hola mundo".
@@ -20,7 +21,7 @@ Y aquí está el llamado usando ese archivo de tipo clase:
 
 ![image](https://github.com/user-attachments/assets/97ef5059-184d-48b8-9f72-e7f82f4c1458)
 
-* Creación de repositorio.
+* Configuración git, crear repositorio.
 
 Para crear un repositorio primero fuí a al apartado "crear nuevo repositorio", añadí un titulo y una descripción y lo deje como publico.
 Ahora, en el cmder, generé una llave con el comando:
@@ -39,6 +40,21 @@ Para corroborar, ejecute el comando:
 > ssh -T git@github.com
 
 Como todo salió  bien, simplemnete me apareció un mensaje de confirmación en la consola.
-Como parte de los ultimos pasos, me dirigí a la carpeta (main) y ahí ejecute el código:
-> git remote add origin git@github.com:
+Como parte de los ultimos pasos, me dirigí a la carpeta (main) y vincule mi repositorio local con github, con el código:
+> git remote add origin git@github.com:Yuliana-code28/Repositorio-POO-UPQ
 ***
+Luego puse los comandos:
+> git push -u origin main
+
+> git push
+
+> git pull
+
+Donde:
+* "git push -u origin main" es para guardar los cambios en el repositorio remoto (el de githhub) y se asegura de que los guarde en futuras veces
+* "git push -u" es simplemente para guardar esos cambios pero sin hacerlo en el futuro
+* "git pull" descarga los cambios recientes del repositorio, ayuda a mantener el código actualizado.
+# RESULTADO
+
+# CONCLUSIONES
+Creo que la parte del codigo de Java fue bastante sencilla, pero la configuración de git puede ser un poco confunsa, sin embargo, creo que con practica será mucho más sencillo. 
