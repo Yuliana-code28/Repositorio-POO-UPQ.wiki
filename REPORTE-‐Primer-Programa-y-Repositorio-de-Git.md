@@ -23,5 +23,22 @@ Y aquí está el llamado usando ese archivo de tipo clase:
 * Creación de repositorio.
 
 Para crear un repositorio primero fuí a al apartado "crear nuevo repositorio", añadí un titulo y una descripción y lo deje como publico.
-Ahora, en el cmder, introduje los siguientes comandos  en orden:
-1. 
+Ahora, en el cmder, generé una llave con el comando:
+> ssh-keygen -t ed25519 -C “124048858@upq.edu.mx"
+
+Esto dio como resultado una llave pública y otra privada.
+Después use el comando:
+> eval "$(ssh-agent -s)"
+
+Esto genera un agente, después de eso, use:
+
+> ssh-add vaide@Yulislapp ~/.ssh/id_ed25519
+
+que sirvió  para agregar una clave privada al agente ssh.
+Para corroborar, ejecute el comando:
+> ssh -T git@github.com
+
+Como todo salió  bien, simplemnete me apareció un mensaje de confirmación en la consola.
+Como parte de los ultimos pasos, me dirigí a la carpeta (main) y ahí ejecute el código:
+> git remote add origin git@github.com:
+***
