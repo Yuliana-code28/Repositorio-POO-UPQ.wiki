@@ -29,7 +29,12 @@ Ahora, en el cmder, generé una llave con el comando:
 > ssh-keygen -t ed25519 -C “124048858@upq.edu.mx"
 
 Esto dio como resultado una llave pública y otra privada.
-Después use el comando:
+
+Ahora fuí a Github y agregué la llave **PUBLICA**  en  **"SSH KEY"** del apartado **"ssh and GPG keys"** en configuración:
+
+![image](https://github.com/user-attachments/assets/bffedfd9-0a9d-4b28-869e-78598aa538ec)
+
+Después de eso, en cmder use el comando:
 > eval "$(ssh-agent -s)"
 
 Esto genera un agente, después de eso, use:
